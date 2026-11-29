@@ -29,7 +29,7 @@ struct Status {
 Status lock_status(std::string_view state) {
   // Home Assistant's lock binary-sensor device class uses on for unlocked.
   if (state == "locked" || state == "off") return {"locked", Tone::GOOD};
-  if (state == "unlocked" || state == "on") return {"unlocked", Tone::BUSY};
+  if (state == "unlocked" || state == "on") return {"unlocked"};
   if (state == "locking") return {"locking"};
   if (state == "unlocking") return {"unlocking"};
   if (state == "jammed") return {"jammed", Tone::ALERT};
