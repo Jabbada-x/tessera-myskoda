@@ -1,0 +1,29 @@
+id: myskoda
+version: 0.1.0
+api: "0.25"
+icon: car-electric
+maintainer: Jabbada-x
+license: MIT
+stage: beta
+topics: [travel, energy]
+attributes: [ai-developed]
+boards: any
+flash_kb: 14
+
+tiles:
+  - id: vehicle
+    name: tile_name
+    sizes: {min: 1x1, max: 9x9, full: true}
+    memory: 4608
+    example: example
+    options:
+      - {id: battery, kind: entity, domains: [sensor], label: battery}
+      - {id: range, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: range}
+      - {id: lock, kind: entity, domains: [binary_sensor, lock], label: lock}
+      - {id: power, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: power}
+      - {id: odometer, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: odometer}
+      - {id: charging, kind: entity, domains: [sensor], label: charging}
+      - {id: remaining, kind: entity, domains: [sensor], attributes: [unit_of_measurement], label: remaining}
+      - {id: limit, kind: entity, domains: [sensor, number], label: limit}
+      - {id: charge_type, kind: entity, domains: [sensor], label: charge_type}
+      - {id: cable, kind: entity, domains: [binary_sensor], label: cable}

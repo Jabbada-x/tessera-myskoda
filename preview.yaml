@@ -1,0 +1,51 @@
+tiles:
+  - tile: vehicle
+    name: Škoda Enyaq
+    options:
+      battery: sensor.example_battery
+      range: sensor.example_range
+      lock: binary_sensor.example_lock
+      power: sensor.example_power
+      odometer: sensor.example_odometer
+      charging: sensor.example_charging
+      remaining: sensor.example_remaining
+      limit: sensor.example_limit
+      charge_type: sensor.example_charge_type
+      cable: binary_sensor.example_cable
+    sizes: [1x1, 2x1, 2x2, 2x3, 3x2, 3x3, full]
+  - tile: vehicle
+    name: Parked vehicle
+    options:
+      battery: sensor.example_low_battery
+      range: sensor.example_short_range
+      lock: lock.example_unlocked
+      power: sensor.example_zero_power
+      charging: sensor.example_waiting
+    sizes: [1x1, 2x2]
+  - tile: vehicle
+    name: Data unavailable
+    options:
+      battery: sensor.example_unavailable
+      range: sensor.example_unknown
+    sizes: [1x1, 2x2]
+  - tile: vehicle
+    name: New vehicle
+    sizes: [1x1]
+states:
+  sensor.example_battery: {state: '76'}
+  sensor.example_range: {state: '298', attributes: {unit_of_measurement: km}}
+  binary_sensor.example_lock: {state: 'off'}
+  sensor.example_power: {state: '11200', attributes: {unit_of_measurement: W}}
+  sensor.example_odometer: {state: '32480', attributes: {unit_of_measurement: km}}
+  sensor.example_charging: {state: charging}
+  sensor.example_remaining: {state: '85', attributes: {unit_of_measurement: min}}
+  sensor.example_limit: {state: '90'}
+  sensor.example_charge_type: {state: ac}
+  binary_sensor.example_cable: {state: 'on'}
+  sensor.example_low_battery: {state: '12'}
+  sensor.example_short_range: {state: '26', attributes: {unit_of_measurement: mi}}
+  lock.example_unlocked: {state: unlocked}
+  sensor.example_zero_power: {state: '0', attributes: {unit_of_measurement: kW}}
+  sensor.example_waiting: {state: connect_cable}
+  sensor.example_unavailable: {state: unavailable}
+  sensor.example_unknown: {state: unknown}
