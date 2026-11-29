@@ -4,6 +4,8 @@
 
 Die Kachel zeigt Akkustand und geschätzte Reichweite deines Škoda auf einem [Tessera-Display](https://github.com/MaxGramser/homeassistant_espscreen). Auf größeren Kacheln kommen Fahrzeug- und Ladedaten hinzu. Das Plugin liest die ausgewählten Home-Assistant-Entitäten.
 
+![Kompakte Kachel im hellen Modus und Ganzseitenansicht im dunklen Modus](store.png)
+
 ## Einrichtung
 
 1. Richte die [MySkoda-Integration über HACS](https://github.com/skodaconnect/homeassistant-myskoda) oder die [Škoda-Integration in Home Assistant Core](https://www.home-assistant.io/integrations/skoda/) ein. Prüfe, ob Akkustand und Reichweite Werte liefern.

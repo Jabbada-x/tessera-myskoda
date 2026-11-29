@@ -4,6 +4,8 @@
 
 See your Škoda's battery level and estimated range on a [Tessera](https://github.com/MaxGramser/homeassistant_espscreen) display. Larger tiles add vehicle and charging details as space allows. The plugin reads the selected Home Assistant entities.
 
+![Compact and full-page tile in the light and dark themes](store.png)
+
 ## Set up
 
 1. Set up either the [MySkoda custom integration](https://github.com/skodaconnect/homeassistant-myskoda) or the [Škoda integration in Home Assistant Core](https://www.home-assistant.io/integrations/skoda/). Check that the vehicle's battery and range sensors have values.
